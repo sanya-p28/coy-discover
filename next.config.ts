@@ -1,16 +1,13 @@
-import type { NextConfig } from "next";
+﻿import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  images: { unoptimized: true },
+  async rewrites() {
+    return [
+      { source: "/feed", destination: "/api/feed" },
+      { source: "/swipe", destination: "/api/swipe" },
+      { source: "/matches", destination: "/api/matches" },
+    ];
   },
 };
 

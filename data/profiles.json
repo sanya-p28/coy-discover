@@ -1,0 +1,452 @@
+[
+  {
+    "id": "p01",
+    "name": "Aarav",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=80",
+    "bio": "Building side projects by day, hunting for the best filter coffee by evening.",
+    "cityOrCollege": "IIT Delhi",
+    "interests": [
+      "Coffee",
+      "Startups",
+      "Badminton",
+      "Indie Music"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p02",
+    "name": "Meera",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&auto=format&fit=crop&q=80",
+    "bio": "Design student who takes way too many sunset photos and rates momos seriously.",
+    "cityOrCollege": "NIFT Mumbai",
+    "interests": [
+      "Photography",
+      "UI/UX",
+      "Street Food",
+      "Sketching"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p03",
+    "name": "Kabir",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&auto=format&fit=crop&q=80",
+    "bio": "Weekend runner, acoustic guitar beginner, and chronic playlist curator.",
+    "cityOrCollege": "Bengaluru",
+    "interests": [
+      "Running",
+      "Guitar",
+      "Books",
+      "Formula 1"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p04",
+    "name": "Ananya",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&auto=format&fit=crop&q=80",
+    "bio": "Literature major obsessed with thrift stores, rainy walks, and cold brew.",
+    "cityOrCollege": "Lady Shri Ram College",
+    "interests": [
+      "Poetry",
+      "Thrifting",
+      "Cold Brew",
+      "Cinema"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p05",
+    "name": "Rohan",
+    "age": 24,
+    "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&auto=format&fit=crop&q=80",
+    "bio": "Product analyst who cooks a solid aglio e olio and never skips trivia night.",
+    "cityOrCollege": "Gurugram",
+    "interests": [
+      "Cooking",
+      "Quiz Nights",
+      "Hiking",
+      "Chess"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p06",
+    "name": "Diya",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&auto=format&fit=crop&q=80",
+    "bio": "Classical dancer learning Python. Looking for someone to split dessert with.",
+    "cityOrCollege": "Manipal University Jaipur",
+    "interests": [
+      "Dance",
+      "Baking",
+      "Travel",
+      "Board Games"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p07",
+    "name": "Vikram",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&auto=format&fit=crop&q=80",
+    "bio": "Open-source contributor, dog person, and amateur bouldering enthusiast.",
+    "cityOrCollege": "BITS Pilani",
+    "interests": [
+      "Bouldering",
+      "Dogs",
+      "Linux",
+      "Sci-Fi"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p08",
+    "name": "Tara",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=80",
+    "bio": "Architecture final year. I judge buildings by their staircases and cafes by lighting.",
+    "cityOrCollege": "SPA Delhi",
+    "interests": [
+      "Architecture",
+      "Cafes",
+      "Pottery",
+      "Jazz"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p09",
+    "name": "Aditya",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=600&auto=format&fit=crop&q=80",
+    "bio": "Table tennis regular and midnight biryani advocate. Tell me your top 3 movies.",
+    "cityOrCollege": "IIIT Hyderabad",
+    "interests": [
+      "Table Tennis",
+      "Movies",
+      "Biryani",
+      "Podcasts"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p10",
+    "name": "Naina",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&auto=format&fit=crop&q=80",
+    "bio": "Psychology undergrad who loves golden hour drives and indie gigs.",
+    "cityOrCollege": "Christ University",
+    "interests": [
+      "Concerts",
+      "Psychology",
+      "Road Trips",
+      "Matcha"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p11",
+    "name": "Siddharth",
+    "age": 24,
+    "photo": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=600&auto=format&fit=crop&q=80",
+    "bio": "Hardware tinkerer and street photography nerd exploring Noida & Delhi.",
+    "cityOrCollege": "Noida",
+    "interests": [
+      "Robotics",
+      "Photography",
+      "Cycling",
+      "Ramen"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p12",
+    "name": "Kavya",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600&auto=format&fit=crop&q=80",
+    "bio": "Trying every bookstore cafe in town. Bonus points if you have book recs.",
+    "cityOrCollege": "Pune",
+    "interests": [
+      "Reading",
+      "Journaling",
+      "Yoga",
+      "Tea"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p13",
+    "name": "Arjun",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?w=600&auto=format&fit=crop&q=80",
+    "bio": "Football on Sundays, clean code on Mondays, stand-up comedy on Fridays.",
+    "cityOrCollege": "NIT Trichy",
+    "interests": [
+      "Football",
+      "Stand-up",
+      "Coding",
+      "Gaming"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p14",
+    "name": "Riya",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop&q=80",
+    "bio": "Plant mom with 14 succulents and zero chill when it comes to board games.",
+    "cityOrCollege": "Jaipur",
+    "interests": [
+      "Plants",
+      "Catan",
+      "Painting",
+      "Pilates"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p15",
+    "name": "Dev",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=600&auto=format&fit=crop&q=80",
+    "bio": "Audio engineer mixing beats and hunting down old vinyl records.",
+    "cityOrCollege": "Mumbai",
+    "interests": [
+      "Music Production",
+      "Vinyl",
+      "Skateboarding",
+      "Anime"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p16",
+    "name": "Ishita",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&auto=format&fit=crop&q=80",
+    "bio": "Economics grad who speaks fluent sarcasm and loves museum hopping.",
+    "cityOrCollege": "St. Xavier's Mumbai",
+    "interests": [
+      "Museums",
+      "Economics",
+      "Swimming",
+      "Sushi"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p17",
+    "name": "Karan",
+    "age": 24,
+    "photo": "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=600&auto=format&fit=crop&q=80",
+    "bio": "Trekked Triund twice and still can't pack light. Always down for chai.",
+    "cityOrCollege": "Chandigarh",
+    "interests": [
+      "Trekking",
+      "Chai",
+      "Photography",
+      "Cricket"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p18",
+    "name": "Sana",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?w=600&auto=format&fit=crop&q=80",
+    "bio": "Fashion styling intern. I will make sure our candid photos actually look good.",
+    "cityOrCollege": "Pearl Academy",
+    "interests": [
+      "Fashion",
+      "Reels",
+      "Brunch",
+      "Art Galleries"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p19",
+    "name": "Nikhil",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=600&auto=format&fit=crop&q=80",
+    "bio": "ML researcher teaching models to see while learning how to parallel park.",
+    "cityOrCollege": "IIT Bombay",
+    "interests": [
+      "AI/ML",
+      "Basketball",
+      "Sci-Fi",
+      "Espresso"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p20",
+    "name": "Priya",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?w=600&auto=format&fit=crop&q=80",
+    "bio": "Biotech student who bakes sourdough on weekends and loves dogs more than people.",
+    "cityOrCollege": "VIT Vellore",
+    "interests": [
+      "Sourdough",
+      "Dogs",
+      "Badminton",
+      "Documentaries"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p21",
+    "name": "Yash",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=600&auto=format&fit=crop&q=80",
+    "bio": "Fintech dev by week, amateur chef experimenting with Thai curries by weekend.",
+    "cityOrCollege": "Hyderabad",
+    "interests": [
+      "Thai Food",
+      "Tennis",
+      "FinTech",
+      "Travel"
+    ],
+    "likedCurrentUser": true
+  },
+  {
+    "id": "p22",
+    "name": "Aanya",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&auto=format&fit=crop&q=80",
+    "bio": "Journalism student collecting weird trivia and late-night metro stories.",
+    "cityOrCollege": "Jamia Millia Islamia",
+    "interests": [
+      "Writing",
+      "Podcasts",
+      "Street Art",
+      "Cold Coffee"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p23",
+    "name": "Harsh",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=600&auto=format&fit=crop&q=80",
+    "bio": "Calisthenics nerd and minimalist who owns 6 black t-shirts and 40 books.",
+    "cityOrCollege": "DTU Delhi",
+    "interests": [
+      "Calisthenics",
+      "Minimalism",
+      "Non-Fiction",
+      "Chess"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p24",
+    "name": "Zoya",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1517365830460-955ce3ccd263?w=600&auto=format&fit=crop&q=80",
+    "bio": "Illustration artist who loves rainy afternoons, ghazals, and spicy ramen.",
+    "cityOrCollege": "Kolkata",
+    "interests": [
+      "Illustration",
+      "Ghazals",
+      "Ramen",
+      "Origami"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p25",
+    "name": "Pranav",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=600&auto=format&fit=crop&q=80",
+    "bio": "Debate society captain who can argue passionately about pineapple on pizza.",
+    "cityOrCollege": "Ashoka University",
+    "interests": [
+      "Debate",
+      "History",
+      "Cycling",
+      "Jazz"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p26",
+    "name": "Nandini",
+    "age": 21,
+    "photo": "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?w=600&auto=format&fit=crop&q=80",
+    "bio": "Learning Spanish, practicing ukulele, and hunting for the best cheesecake.",
+    "cityOrCollege": "Chennai",
+    "interests": [
+      "Ukulele",
+      "Languages",
+      "Cheesecake",
+      "Beach Walks"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p27",
+    "name": "Ritvik",
+    "age": 24,
+    "photo": "https://images.unsplash.com/photo-1508341591423-4347099e1f19?w=600&auto=format&fit=crop&q=80",
+    "bio": "Systems engineer who loves sunrise rides and fixing everyone's Wi-Fi.",
+    "cityOrCollege": "Bengaluru",
+    "interests": [
+      "Motorcycles",
+      "Distributed Systems",
+      "Filter Coffee",
+      "Camping"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p28",
+    "name": "Simran",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=600&auto=format&fit=crop&q=80",
+    "bio": "Marketing grad with a camera roll full of stray cats and good matcha spots.",
+    "cityOrCollege": "NMIMS Mumbai",
+    "interests": [
+      "Cats",
+      "Matcha",
+      "Branding",
+      "Pilates"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p29",
+    "name": "Varun",
+    "age": 23,
+    "photo": "https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?w=600&auto=format&fit=crop&q=80",
+    "bio": "Film club secretary. Let's watch an A24 movie and overanalyze the ending.",
+    "cityOrCollege": "SRCC Delhi",
+    "interests": [
+      "Filmmaking",
+      "A24",
+      "Squash",
+      "Vinyl"
+    ],
+    "likedCurrentUser": false
+  },
+  {
+    "id": "p30",
+    "name": "Aditi",
+    "age": 22,
+    "photo": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?w=600&auto=format&fit=crop&q=80",
+    "bio": "Data science grad who loves pottery workshops, sunset runs, and dark chocolate.",
+    "cityOrCollege": "Noida",
+    "interests": [
+      "Pottery",
+      "Running",
+      "Data Science",
+      "Dark Chocolate"
+    ],
+    "likedCurrentUser": false
+  }
+]
